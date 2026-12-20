@@ -8,4 +8,4 @@ A collection of projects, hands-on exercises, and implementations developed as p
 
 - [Module 1](lca-lc-foundations/module1): foundational models, prompting, tools, web search, memory, multimodal messages, and a personal chef agent.
 
-These are course-based learning exercises. Configure your own API credentials locally before running the examples. Notebook execution outputs are omitted for publication.
+These are course-based learning exercises. Configure your own API credentials locally before running the examples. Notebook execution outputs are included so examples can be viewed without rerunning them. Sensitive execution details are redacted.
